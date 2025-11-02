@@ -17,7 +17,6 @@ public class Serveur {
             int portClient = paquet.getPort();
             System.out.println("Message reçu de " + adresseClient.getHostAddress() + ":" + portClient);
             System.out.println("Contenu: " + message);
-            System.out.println("----------------------");
         }
     }
 }
